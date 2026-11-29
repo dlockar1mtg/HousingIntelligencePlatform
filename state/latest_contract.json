@@ -2,10 +2,10 @@
  "contract_version": "1.3.0",
  "domain": "housing",
  "model_version": "V11.1",
- "generated_at_utc": "2026-11-24T01:21:25+00:00",
+ "generated_at_utc": "2026-11-29T21:47:36+00:00",
  "source_repository": "dlockar1mtg/HousingIntelligencePlatform",
- "source_commit": "efbc6d7d448b80e146e534f182b05fb7bebf3e84",
- "source_run_id": "45301201833",
+ "source_commit": "4653aa03f035425d032424098b1c547bc65a4d93",
+ "source_run_id": "46311756210",
  "certification_status": "PROVISIONAL",
  "data_freshness": {
   "Zillow ZHVI": "2026-10-31",
@@ -25,12 +25,12 @@
   "FRED ACTLISCOU48397": "2026-10-01",
   "FRED ACTLISCOU48439": "2026-10-01",
   "FRED ACTLISCOU48497": "2026-10-01",
-  "FRED ATNHPIUS19124Q": "2026-04-01",
+  "FRED ATNHPIUS19124Q": "2026-07-01",
   "FRED ATNHPIUS20015A": "2025-01-01",
   "FRED ATNHPIUS20079A": "2025-01-01",
   "FRED ATNHPIUS20173A": "2025-01-01",
   "FRED ATNHPIUS20191A": "2025-01-01",
-  "FRED ATNHPIUS23104Q": "2026-04-01",
+  "FRED ATNHPIUS23104Q": "2026-07-01",
   "FRED ATNHPIUS48085A": "2025-01-01",
   "FRED ATNHPIUS48113A": "2025-01-01",
   "FRED ATNHPIUS48121A": "2025-01-01",
@@ -42,7 +42,7 @@
   "FRED ATNHPIUS48397A": "2025-01-01",
   "FRED ATNHPIUS48439A": "2025-01-01",
   "FRED ATNHPIUS48497A": "2025-01-01",
-  "FRED ATNHPIUS48620Q": "2026-04-01",
+  "FRED ATNHPIUS48620Q": "2026-07-01",
   "FRED BPPRIV020015": "2025-01-01",
   "FRED BPPRIV020079": "2025-01-01",
   "FRED BPPRIV020173": "2025-01-01",
@@ -59,14 +59,14 @@
   "FRED BPPRIV048439": "2025-01-01",
   "FRED BPPRIV048497": "2025-01-01",
   "FRED CPIAUCSL": "2026-10-01",
-  "FRED DALL148BPPRIVSA": "2026-09-01",
+  "FRED DALL148BPPRIVSA": "2026-10-01",
   "FRED DALL148LF": "2026-09-01",
   "FRED DALL148NAN": "2026-10-01",
   "FRED DALL148UR": "2026-09-01",
-  "FRED DGS10": "2026-11-20",
+  "FRED DGS10": "2026-11-25",
   "FRED FEDFUNDS": "2026-10-01",
   "FRED HOUST": "2026-10-01",
-  "FRED HSN1F": "2026-09-01",
+  "FRED HSN1F": "2026-10-01",
   "FRED MELIPRCOUNTY20015": "2026-09-01",
   "FRED MELIPRCOUNTY20173": "2026-09-01",
   "FRED MELIPRCOUNTY48085": "2026-09-01",
@@ -80,8 +80,8 @@
   "FRED MELIPRCOUNTY48397": "2026-09-01",
   "FRED MELIPRCOUNTY48439": "2026-09-01",
   "FRED MELIPRCOUNTY48497": "2026-09-01",
-  "FRED MORTGAGE30US": "2026-11-19",
-  "FRED MSACSR": "2026-09-01",
+  "FRED MORTGAGE30US": "2026-11-25",
+  "FRED MSACSR": "2026-10-01",
   "FRED PAYEMS": "2026-10-01",
   "FRED PERMIT": "2026-10-01",
   "FRED UMCSENT": "2026-10-01",
@@ -90,43 +90,43 @@
   "FRED WICH620NAN": "2026-10-01",
   "FRED WICH620URN": "2026-09-01"
  },
- "latest_input_observation": "2026-11-20",
+ "latest_input_observation": "2026-11-25",
  "markets": [
   {
    "market": "Wichita Composite",
-   "market_state_as_of": "2026-06-30",
-   "months_behind_latest_input": 5,
+   "market_state_as_of": "2026-09-30",
+   "months_behind_latest_input": 2,
    "market_regime": "Expansion",
-   "entry_score": 41.705,
+   "entry_score": 44.95,
    "signal": "Slight Wait",
    "market_rank": 1,
-   "market_ranking_score": 45.768,
-   "hpi": 312.75,
-   "hpi_yoy": 0.04539225189691476,
-   "predicted_12m_growth": 0.02654,
+   "market_ranking_score": 49.906,
+   "hpi": 320.61,
+   "hpi_yoy": 0.05892261452587788,
+   "predicted_12m_growth": 0.03872,
    "prediction_basis": "FINAL_MODEL",
    "realized_growth_for_that_period": null,
-   "forecast_confidence": 72.56,
-   "walk_forward_mae": 0.0274,
+   "forecast_confidence": 72.8,
+   "walk_forward_mae": 0.0272,
    "walk_forward": {
-    "quarters": 62,
+    "quarters": 63,
     "gap_quarters": 3,
-    "mae": 0.0274,
-    "direction_accuracy": 0.806
+    "mae": 0.0272,
+    "direction_accuracy": 0.81
    },
-   "mortgage_30yr": 7.28,
-   "rate_features_as_of": "2026-11-19",
-   "zillow_zhvi": 219622.0,
-   "payment_to_income_ratio": 0.204,
+   "mortgage_30yr": 7.21,
+   "rate_features_as_of": "2026-11-25",
+   "zillow_zhvi": 219708.0,
+   "payment_to_income_ratio": 0.2026,
    "calibration": {
     "status": "FAIL",
-    "correlation": -0.466,
-    "rank_correlation": -0.369,
+    "correlation": -0.469,
+    "rank_correlation": -0.364,
     "in_sample": false,
     "method": "OUT_OF_SAMPLE_POINT_IN_TIME_WALK_FORWARD_MOMENTUM",
-    "quarters": 62,
-    "mean_growth_neutral_or_better": 0.0376,
-    "mean_growth_below_neutral": 0.0679,
+    "quarters": 63,
+    "mean_growth_neutral_or_better": 0.0372,
+    "mean_growth_below_neutral": 0.0684,
     "pass_marks": {
      "min_quarters": 40,
      "min_rank_correlation": 0.1,
@@ -135,8 +135,8 @@
    },
    "simulated_score_peak": {
     "months": 36,
-    "expected_entry_score": 48.445,
-    "prob_neutral_or_better": 0.5115,
+    "expected_entry_score": 51.682,
+    "prob_neutral_or_better": 0.722,
     "timing_advice": false,
     "note": "Scenario output, not timing advice: the Entry Score failed its out-of-sample timing test."
    },
@@ -144,120 +144,130 @@
    "outlook": [
     {
      "months": 0,
-     "entry_score_median": 44.3,
-     "entry_score_p10": 42.76,
-     "entry_score_p90": 46.22,
-     "growth_p10": 0.02175,
-     "growth_mean": 0.02774,
-     "growth_p90": 0.03727,
-     "mortgage_mean": 7.28,
-     "growth_median": 0.02557,
-     "mortgage_p10": 7.28,
-     "mortgage_p50": 7.28,
-     "mortgage_p90": 7.28,
-     "prob_neutral_or_better": 0.007
+     "entry_score_median": 46.3,
+     "entry_score_p10": 44.68,
+     "entry_score_p90": 47.9,
+     "growth_p10": 0.033,
+     "growth_mean": 0.03736,
+     "growth_p90": 0.04036,
+     "mortgage_mean": 7.21,
+     "growth_median": 0.03751,
+     "mortgage_p10": 7.21,
+     "mortgage_p50": 7.21,
+     "mortgage_p90": 7.21,
+     "prob_neutral_or_better": 0.0835
     },
     {
      "months": 6,
-     "entry_score_median": 45.99,
-     "entry_score_p10": 41.09,
-     "entry_score_p90": 52.43,
-     "growth_p10": 0.02206,
-     "growth_mean": 0.02805,
-     "growth_p90": 0.03731,
-     "mortgage_mean": 7.162,
-     "growth_median": 0.02567,
-     "mortgage_p10": 6.332,
+     "entry_score_median": 48.5,
+     "entry_score_p10": 43.76,
+     "entry_score_p90": 54.65,
+     "growth_p10": 0.03317,
+     "growth_mean": 0.0374,
+     "growth_p90": 0.04072,
+     "mortgage_mean": 7.164,
+     "growth_median": 0.03742,
+     "mortgage_p10": 6.342,
      "mortgage_p50": 7.094,
      "mortgage_p90": 8.097,
-     "prob_neutral_or_better": 0.3085
+     "prob_neutral_or_better": 0.5565
     },
     {
      "months": 12,
-     "entry_score_median": 46.47,
-     "entry_score_p10": 40.38,
-     "entry_score_p90": 54.07,
-     "growth_p10": 0.02216,
-     "growth_mean": 0.02839,
-     "growth_p90": 0.03781,
-     "mortgage_mean": 7.155,
-     "growth_median": 0.02572,
-     "mortgage_p10": 6.01,
-     "mortgage_p50": 7.003,
-     "mortgage_p90": 8.51,
-     "prob_neutral_or_better": 0.369
+     "entry_score_median": 49.49,
+     "entry_score_p10": 43.31,
+     "entry_score_p90": 56.67,
+     "growth_p10": 0.0332,
+     "growth_mean": 0.03764,
+     "growth_p90": 0.04274,
+     "mortgage_mean": 7.165,
+     "growth_median": 0.03746,
+     "mortgage_p10": 6.02,
+     "mortgage_p50": 7.013,
+     "mortgage_p90": 8.52,
+     "prob_neutral_or_better": 0.63
     },
     {
      "months": 18,
-     "entry_score_median": 46.94,
-     "entry_score_p10": 39.53,
-     "entry_score_p90": 55.59,
-     "growth_p10": 0.02218,
-     "growth_mean": 0.02847,
-     "growth_p90": 0.03817,
-     "mortgage_mean": 7.148,
-     "growth_median": 0.02557,
+     "entry_score_median": 50.11,
+     "entry_score_p10": 42.68,
+     "entry_score_p90": 58.17,
+     "growth_p10": 0.03312,
+     "growth_mean": 0.03774,
+     "growth_p90": 0.04289,
+     "mortgage_mean": 7.153,
+     "growth_median": 0.03743,
      "mortgage_p10": 5.748,
-     "mortgage_p50": 6.93,
-     "mortgage_p90": 9.004,
-     "prob_neutral_or_better": 0.4235
+     "mortgage_p50": 6.931,
+     "mortgage_p90": 9.014,
+     "prob_neutral_or_better": 0.6645
     },
     {
      "months": 24,
-     "entry_score_median": 47.36,
-     "entry_score_p10": 39.03,
-     "entry_score_p90": 56.94,
-     "growth_p10": 0.02216,
-     "growth_mean": 0.02907,
-     "growth_p90": 0.04101,
-     "mortgage_mean": 7.108,
-     "growth_median": 0.02573,
+     "entry_score_median": 50.73,
+     "entry_score_p10": 42.44,
+     "entry_score_p90": 59.31,
+     "growth_p10": 0.03316,
+     "growth_mean": 0.03827,
+     "growth_p90": 0.04437,
+     "mortgage_mean": 7.113,
+     "growth_median": 0.03753,
      "mortgage_p10": 5.455,
-     "mortgage_p50": 6.901,
-     "mortgage_p90": 9.356,
-     "prob_neutral_or_better": 0.4645
+     "mortgage_p50": 6.91,
+     "mortgage_p90": 9.366,
+     "prob_neutral_or_better": 0.6915
     },
     {
      "months": 30,
-     "entry_score_median": 47.87,
-     "entry_score_p10": 38.81,
-     "entry_score_p90": 57.84,
-     "growth_p10": 0.02217,
-     "growth_mean": 0.03041,
-     "growth_p90": 0.04128,
-     "mortgage_mean": 7.031,
-     "growth_median": 0.0258,
-     "mortgage_p10": 5.001,
-     "mortgage_p50": 6.852,
+     "entry_score_median": 51.12,
+     "entry_score_p10": 42.18,
+     "entry_score_p90": 60.36,
+     "growth_p10": 0.03317,
+     "growth_mean": 0.03939,
+     "growth_p90": 0.04485,
+     "mortgage_mean": 7.035,
+     "growth_median": 0.03751,
+     "mortgage_p10": 5.011,
+     "mortgage_p50": 6.862,
      "mortgage_p90": 9.629,
-     "prob_neutral_or_better": 0.4935
+     "prob_neutral_or_better": 0.696
     },
     {
      "months": 36,
-     "entry_score_median": 48.19,
-     "entry_score_p10": 38.21,
-     "entry_score_p90": 58.52,
-     "growth_p10": 0.02216,
-     "growth_mean": 0.03139,
-     "growth_p90": 0.04306,
-     "mortgage_mean": 7.033,
-     "growth_median": 0.02607,
-     "mortgage_p10": 4.809,
-     "mortgage_p50": 6.83,
+     "entry_score_median": 51.63,
+     "entry_score_p10": 41.84,
+     "entry_score_p90": 60.74,
+     "growth_p10": 0.03316,
+     "growth_mean": 0.04029,
+     "growth_p90": 0.04655,
+     "mortgage_mean": 7.041,
+     "growth_median": 0.03751,
+     "mortgage_p10": 4.819,
+     "mortgage_p50": 6.84,
      "mortgage_p90": 9.991,
-     "prob_neutral_or_better": 0.5115
+     "prob_neutral_or_better": 0.722
     }
    ],
    "trigger": {
     "next_signal": "Neutral / Fair Value",
-    "points_needed": 6.3,
-    "mortgage_rate_drop_needed": 1.57,
-    "mortgage_rate_now": 7.28,
-    "mortgage_rate_as_of": "2026-11-19",
-    "plain_english": "Wichita Composite needs about 6.3 more entry-score points to reach Neutral / Fair Value. That could roughly come from a 1.57 point mortgage-rate drop (from 7.28% on 2026-11-19 to about 5.71%), a 52.5% inventory-growth improvement, or a combination.",
+    "points_needed": 3.05,
+    "mortgage_rate_drop_needed": 0.76,
+    "mortgage_rate_now": 7.21,
+    "mortgage_rate_as_of": "2026-11-25",
+    "plain_english": "Wichita Composite needs about 3.0 more entry-score points to reach Neutral / Fair Value. That could roughly come from a 0.76 point mortgage-rate drop (from 7.21% on 2026-11-25 to about 6.45%), a 25.4% inventory-growth improvement, or a combination.",
     "heuristic": true
    },
    "alerts": [
+    {
+     "severity": "High",
+     "type": "Entry Score Change",
+     "message": "Wichita Composite entry score changed by +3.2."
+    },
+    {
+     "severity": "Medium",
+     "type": "Forecast Change",
+     "message": "Wichita Composite forecast changed by +1.2 points."
+    },
     {
      "severity": "Informational",
      "type": "Simulated Score Path",
@@ -267,39 +277,39 @@
   },
   {
    "market": "DFW Composite",
-   "market_state_as_of": "2026-06-30",
-   "months_behind_latest_input": 5,
+   "market_state_as_of": "2026-09-30",
+   "months_behind_latest_input": 2,
    "market_regime": "Neutral / Transition",
-   "entry_score": 37.577,
+   "entry_score": 36.583,
    "signal": "Slight Wait",
    "market_rank": 2,
-   "market_ranking_score": 41.455,
-   "hpi": 417.322,
-   "hpi_yoy": 0.005736953281366031,
-   "predicted_12m_growth": 0.01008,
+   "market_ranking_score": 40.952,
+   "hpi": 416.707,
+   "hpi_yoy": 0.005529474645615373,
+   "predicted_12m_growth": 0.00953,
    "prediction_basis": "FINAL_MODEL",
    "realized_growth_for_that_period": null,
-   "forecast_confidence": 54.27,
-   "walk_forward_mae": 0.0457,
+   "forecast_confidence": 54.83,
+   "walk_forward_mae": 0.0452,
    "walk_forward": {
-    "quarters": 62,
+    "quarters": 63,
     "gap_quarters": 3,
-    "mae": 0.0457,
-    "direction_accuracy": 0.855
+    "mae": 0.0452,
+    "direction_accuracy": 0.857
    },
-   "mortgage_30yr": 7.28,
-   "rate_features_as_of": "2026-11-19",
-   "zillow_zhvi": 356915.0,
-   "payment_to_income_ratio": 0.2547,
+   "mortgage_30yr": 7.21,
+   "rate_features_as_of": "2026-11-25",
+   "zillow_zhvi": 355020.0,
+   "payment_to_income_ratio": 0.2516,
    "calibration": {
     "status": "FAIL",
-    "correlation": -0.293,
-    "rank_correlation": -0.065,
+    "correlation": -0.297,
+    "rank_correlation": -0.064,
     "in_sample": false,
     "method": "OUT_OF_SAMPLE_POINT_IN_TIME_WALK_FORWARD_MOMENTUM",
-    "quarters": 62,
-    "mean_growth_neutral_or_better": 0.0532,
-    "mean_growth_below_neutral": 0.0901,
+    "quarters": 63,
+    "mean_growth_neutral_or_better": 0.0519,
+    "mean_growth_below_neutral": 0.0923,
     "pass_marks": {
      "min_quarters": 40,
      "min_rank_correlation": 0.1,
@@ -308,8 +318,8 @@
    },
    "simulated_score_peak": {
     "months": 36,
-    "expected_entry_score": 45.192,
-    "prob_neutral_or_better": 0.322,
+    "expected_entry_score": 44.241,
+    "prob_neutral_or_better": 0.2875,
     "timing_advice": false,
     "note": "Scenario output, not timing advice: the Entry Score failed its out-of-sample timing test."
    },
@@ -317,124 +327,124 @@
    "outlook": [
     {
      "months": 0,
-     "entry_score_median": 39.67,
-     "entry_score_p10": 38.47,
-     "entry_score_p90": 41.31,
-     "growth_p10": 0.00861,
-     "growth_mean": 0.00995,
-     "growth_p90": 0.01046,
-     "mortgage_mean": 7.28,
-     "growth_median": 0.01023,
-     "mortgage_p10": 7.28,
-     "mortgage_p50": 7.28,
-     "mortgage_p90": 7.28,
+     "entry_score_median": 38.74,
+     "entry_score_p10": 37.46,
+     "entry_score_p90": 40.39,
+     "growth_p10": 0.00874,
+     "growth_mean": 0.00925,
+     "growth_p90": 0.00967,
+     "mortgage_mean": 7.21,
+     "growth_median": 0.00912,
+     "mortgage_p10": 7.21,
+     "mortgage_p50": 7.21,
+     "mortgage_p90": 7.21,
      "prob_neutral_or_better": 0.0
     },
     {
      "months": 6,
-     "entry_score_median": 41.71,
-     "entry_score_p10": 36.75,
-     "entry_score_p90": 46.45,
-     "growth_p10": 0.00768,
-     "growth_mean": 0.00945,
-     "growth_p90": 0.01036,
-     "mortgage_mean": 7.175,
-     "growth_median": 0.00998,
-     "mortgage_p10": 6.35,
+     "entry_score_median": 40.65,
+     "entry_score_p10": 35.97,
+     "entry_score_p90": 45.59,
+     "growth_p10": 0.00871,
+     "growth_mean": 0.00935,
+     "growth_p90": 0.0099,
+     "mortgage_mean": 7.177,
+     "growth_median": 0.00921,
+     "mortgage_p10": 6.359,
      "mortgage_p50": 7.121,
      "mortgage_p90": 8.103,
-     "prob_neutral_or_better": 0.024
+     "prob_neutral_or_better": 0.0065
     },
     {
      "months": 12,
-     "entry_score_median": 42.3,
-     "entry_score_p10": 36.24,
-     "entry_score_p90": 48.63,
-     "growth_p10": 0.00655,
-     "growth_mean": 0.00917,
-     "growth_p90": 0.0103,
-     "mortgage_mean": 7.171,
-     "growth_median": 0.0098,
-     "mortgage_p10": 6.032,
-     "mortgage_p50": 7.039,
-     "mortgage_p90": 8.519,
-     "prob_neutral_or_better": 0.137
+     "entry_score_median": 41.28,
+     "entry_score_p10": 35.41,
+     "entry_score_p90": 47.82,
+     "growth_p10": 0.00863,
+     "growth_mean": 0.0093,
+     "growth_p90": 0.00993,
+     "mortgage_mean": 7.181,
+     "growth_median": 0.00914,
+     "mortgage_p10": 6.042,
+     "mortgage_p50": 7.049,
+     "mortgage_p90": 8.529,
+     "prob_neutral_or_better": 0.093
     },
     {
      "months": 18,
-     "entry_score_median": 43.14,
-     "entry_score_p10": 35.76,
-     "entry_score_p90": 50.69,
-     "growth_p10": 0.00649,
-     "growth_mean": 0.00894,
-     "growth_p90": 0.01019,
-     "mortgage_mean": 7.165,
-     "growth_median": 0.00947,
+     "entry_score_median": 42.21,
+     "entry_score_p10": 34.99,
+     "entry_score_p90": 49.9,
+     "growth_p10": 0.00849,
+     "growth_mean": 0.00929,
+     "growth_p90": 0.00996,
+     "mortgage_mean": 7.169,
+     "growth_median": 0.00911,
      "mortgage_p10": 5.774,
      "mortgage_p50": 6.976,
-     "mortgage_p90": 9.016,
-     "prob_neutral_or_better": 0.221
+     "mortgage_p90": 9.027,
+     "prob_neutral_or_better": 0.1865
     },
     {
      "months": 24,
-     "entry_score_median": 43.96,
-     "entry_score_p10": 35.67,
-     "entry_score_p90": 52.14,
-     "growth_p10": 0.00639,
-     "growth_mean": 0.00881,
-     "growth_p90": 0.01002,
-     "mortgage_mean": 7.128,
-     "growth_median": 0.00921,
+     "entry_score_median": 43.03,
+     "entry_score_p10": 34.83,
+     "entry_score_p90": 51.3,
+     "growth_p10": 0.00837,
+     "growth_mean": 0.00934,
+     "growth_p90": 0.00998,
+     "mortgage_mean": 7.134,
+     "growth_median": 0.00901,
      "mortgage_p10": 5.485,
-     "mortgage_p50": 6.961,
-     "mortgage_p90": 9.371,
-     "prob_neutral_or_better": 0.2655
+     "mortgage_p50": 6.971,
+     "mortgage_p90": 9.381,
+     "prob_neutral_or_better": 0.2425
     },
     {
      "months": 30,
-     "entry_score_median": 44.55,
-     "entry_score_p10": 35.54,
-     "entry_score_p90": 53.75,
-     "growth_p10": 0.0062,
-     "growth_mean": 0.00942,
-     "growth_p90": 0.01001,
-     "mortgage_mean": 7.056,
-     "growth_median": 0.00907,
-     "mortgage_p10": 5.043,
-     "mortgage_p50": 6.919,
+     "entry_score_median": 43.62,
+     "entry_score_p10": 34.79,
+     "entry_score_p90": 52.79,
+     "growth_p10": 0.00826,
+     "growth_mean": 0.01006,
+     "growth_p90": 0.01007,
+     "mortgage_mean": 7.06,
+     "growth_median": 0.00896,
+     "mortgage_p10": 5.053,
+     "mortgage_p50": 6.929,
      "mortgage_p90": 9.645,
-     "prob_neutral_or_better": 0.294
+     "prob_neutral_or_better": 0.2705
     },
     {
      "months": 36,
-     "entry_score_median": 45.09,
-     "entry_score_p10": 35.1,
-     "entry_score_p90": 54.79,
-     "growth_p10": 0.00613,
-     "growth_mean": 0.01012,
-     "growth_p90": 0.01005,
-     "mortgage_mean": 7.06,
-     "growth_median": 0.00893,
-     "mortgage_p10": 4.854,
-     "mortgage_p50": 6.906,
+     "entry_score_median": 44.18,
+     "entry_score_p10": 34.32,
+     "entry_score_p90": 53.67,
+     "growth_p10": 0.00818,
+     "growth_mean": 0.01079,
+     "growth_p90": 0.01009,
+     "mortgage_mean": 7.068,
+     "growth_median": 0.00896,
+     "mortgage_p10": 4.864,
+     "mortgage_p50": 6.916,
      "mortgage_p90": 10.01,
-     "prob_neutral_or_better": 0.322
+     "prob_neutral_or_better": 0.2875
     }
    ],
    "trigger": {
     "next_signal": "Neutral / Fair Value",
-    "points_needed": 10.42,
-    "mortgage_rate_drop_needed": 2.61,
-    "mortgage_rate_now": 7.28,
-    "mortgage_rate_as_of": "2026-11-19",
-    "plain_english": "DFW Composite needs about 10.4 more entry-score points to reach Neutral / Fair Value. That could roughly come from a 2.61 point mortgage-rate drop (from 7.28% on 2026-11-19 to about 4.67%), a 86.9% inventory-growth improvement, or a combination.",
+    "points_needed": 11.42,
+    "mortgage_rate_drop_needed": 2.85,
+    "mortgage_rate_now": 7.21,
+    "mortgage_rate_as_of": "2026-11-25",
+    "plain_english": "DFW Composite needs about 11.4 more entry-score points to reach Neutral / Fair Value. That could roughly come from a 2.85 point mortgage-rate drop (from 7.21% on 2026-11-25 to about 4.36%), a 95.1% inventory-growth improvement, or a combination.",
     "heuristic": true
    },
    "alerts": [
     {
      "severity": "Informational",
      "type": "Simulated Score Path",
-     "message": "DFW Composite: the simulated Entry Score first improves meaningfully at 12 months. This is scenario output, not timing advice."
+     "message": "DFW Composite: the simulated Entry Score first improves meaningfully at 18 months. This is scenario output, not timing advice."
     }
    ]
   }
@@ -448,7 +458,7 @@
   {
    "source": "Zillow ZHVI",
    "latest_observation": "2026-10-31",
-   "age_days": 24,
+   "age_days": 29,
    "warn_days": 75,
    "max_days": 150,
    "level": "OK"
@@ -456,7 +466,7 @@
   {
    "source": "Zillow ZORI",
    "latest_observation": "2026-10-31",
-   "age_days": 24,
+   "age_days": 29,
    "warn_days": 75,
    "max_days": 150,
    "level": "OK"
@@ -464,7 +474,7 @@
   {
    "source": "Realtor Inventory",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 75,
    "max_days": 150,
    "level": "OK"
@@ -472,7 +482,7 @@
   {
    "source": "Census ACS income",
    "latest_observation": "2024-12-31",
-   "age_days": 693,
+   "age_days": 698,
    "warn_days": 800,
    "max_days": 1100,
    "level": "OK"
@@ -480,7 +490,7 @@
   {
    "source": "FRED ACTLISCOU20015",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -488,7 +498,7 @@
   {
    "source": "FRED ACTLISCOU20173",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -496,7 +506,7 @@
   {
    "source": "FRED ACTLISCOU48085",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -504,7 +514,7 @@
   {
    "source": "FRED ACTLISCOU48113",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -512,7 +522,7 @@
   {
    "source": "FRED ACTLISCOU48121",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -520,7 +530,7 @@
   {
    "source": "FRED ACTLISCOU48139",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -528,7 +538,7 @@
   {
    "source": "FRED ACTLISCOU48231",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -536,7 +546,7 @@
   {
    "source": "FRED ACTLISCOU48251",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -544,7 +554,7 @@
   {
    "source": "FRED ACTLISCOU48257",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -552,7 +562,7 @@
   {
    "source": "FRED ACTLISCOU48367",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -560,7 +570,7 @@
   {
    "source": "FRED ACTLISCOU48397",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -568,7 +578,7 @@
   {
    "source": "FRED ACTLISCOU48439",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -576,15 +586,15 @@
   {
    "source": "FRED ACTLISCOU48497",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
   },
   {
    "source": "FRED ATNHPIUS19124Q",
-   "latest_observation": "2026-04-01",
-   "age_days": 237,
+   "latest_observation": "2026-07-01",
+   "age_days": 151,
    "warn_days": 250,
    "max_days": 400,
    "level": "OK"
@@ -592,7 +602,7 @@
   {
    "source": "FRED ATNHPIUS20015A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -600,7 +610,7 @@
   {
    "source": "FRED ATNHPIUS20079A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -608,7 +618,7 @@
   {
    "source": "FRED ATNHPIUS20173A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -616,15 +626,15 @@
   {
    "source": "FRED ATNHPIUS20191A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
   },
   {
    "source": "FRED ATNHPIUS23104Q",
-   "latest_observation": "2026-04-01",
-   "age_days": 237,
+   "latest_observation": "2026-07-01",
+   "age_days": 151,
    "warn_days": 250,
    "max_days": 400,
    "level": "OK"
@@ -632,7 +642,7 @@
   {
    "source": "FRED ATNHPIUS48085A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -640,7 +650,7 @@
   {
    "source": "FRED ATNHPIUS48113A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -648,7 +658,7 @@
   {
    "source": "FRED ATNHPIUS48121A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -656,7 +666,7 @@
   {
    "source": "FRED ATNHPIUS48139A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -664,7 +674,7 @@
   {
    "source": "FRED ATNHPIUS48231A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -672,7 +682,7 @@
   {
    "source": "FRED ATNHPIUS48251A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -680,7 +690,7 @@
   {
    "source": "FRED ATNHPIUS48257A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -688,7 +698,7 @@
   {
    "source": "FRED ATNHPIUS48367A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -696,7 +706,7 @@
   {
    "source": "FRED ATNHPIUS48397A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -704,7 +714,7 @@
   {
    "source": "FRED ATNHPIUS48439A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -712,15 +722,15 @@
   {
    "source": "FRED ATNHPIUS48497A",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
   },
   {
    "source": "FRED ATNHPIUS48620Q",
-   "latest_observation": "2026-04-01",
-   "age_days": 237,
+   "latest_observation": "2026-07-01",
+   "age_days": 151,
    "warn_days": 250,
    "max_days": 400,
    "level": "OK"
@@ -728,7 +738,7 @@
   {
    "source": "FRED BPPRIV020015",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -736,7 +746,7 @@
   {
    "source": "FRED BPPRIV020079",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -744,7 +754,7 @@
   {
    "source": "FRED BPPRIV020173",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -752,7 +762,7 @@
   {
    "source": "FRED BPPRIV020191",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -760,7 +770,7 @@
   {
    "source": "FRED BPPRIV048085",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -768,7 +778,7 @@
   {
    "source": "FRED BPPRIV048113",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -776,7 +786,7 @@
   {
    "source": "FRED BPPRIV048121",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -784,7 +794,7 @@
   {
    "source": "FRED BPPRIV048139",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -792,7 +802,7 @@
   {
    "source": "FRED BPPRIV048231",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -800,7 +810,7 @@
   {
    "source": "FRED BPPRIV048251",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -808,7 +818,7 @@
   {
    "source": "FRED BPPRIV048257",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -816,7 +826,7 @@
   {
    "source": "FRED BPPRIV048367",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -824,7 +834,7 @@
   {
    "source": "FRED BPPRIV048397",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -832,7 +842,7 @@
   {
    "source": "FRED BPPRIV048439",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -840,7 +850,7 @@
   {
    "source": "FRED BPPRIV048497",
    "latest_observation": "2025-01-01",
-   "age_days": 692,
+   "age_days": 697,
    "warn_days": 900,
    "max_days": 1250,
    "level": "OK"
@@ -848,15 +858,15 @@
   {
    "source": "FRED CPIAUCSL",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 75,
    "max_days": 130,
    "level": "OK"
   },
   {
    "source": "FRED DALL148BPPRIVSA",
-   "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "latest_observation": "2026-10-01",
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -864,7 +874,7 @@
   {
    "source": "FRED DALL148LF",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -872,7 +882,7 @@
   {
    "source": "FRED DALL148NAN",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -880,14 +890,14 @@
   {
    "source": "FRED DALL148UR",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
   },
   {
    "source": "FRED DGS10",
-   "latest_observation": "2026-11-20",
+   "latest_observation": "2026-11-25",
    "age_days": 4,
    "warn_days": 10,
    "max_days": 30,
@@ -896,7 +906,7 @@
   {
    "source": "FRED FEDFUNDS",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 70,
    "max_days": 130,
    "level": "OK"
@@ -904,15 +914,15 @@
   {
    "source": "FRED HOUST",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
   },
   {
    "source": "FRED HSN1F",
-   "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "latest_observation": "2026-10-01",
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -920,7 +930,7 @@
   {
    "source": "FRED MELIPRCOUNTY20015",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -928,7 +938,7 @@
   {
    "source": "FRED MELIPRCOUNTY20173",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -936,7 +946,7 @@
   {
    "source": "FRED MELIPRCOUNTY48085",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -944,7 +954,7 @@
   {
    "source": "FRED MELIPRCOUNTY48113",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -952,7 +962,7 @@
   {
    "source": "FRED MELIPRCOUNTY48121",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -960,7 +970,7 @@
   {
    "source": "FRED MELIPRCOUNTY48139",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -968,7 +978,7 @@
   {
    "source": "FRED MELIPRCOUNTY48231",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -976,7 +986,7 @@
   {
    "source": "FRED MELIPRCOUNTY48251",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -984,7 +994,7 @@
   {
    "source": "FRED MELIPRCOUNTY48257",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -992,7 +1002,7 @@
   {
    "source": "FRED MELIPRCOUNTY48367",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1000,7 +1010,7 @@
   {
    "source": "FRED MELIPRCOUNTY48397",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1008,7 +1018,7 @@
   {
    "source": "FRED MELIPRCOUNTY48439",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1016,23 +1026,23 @@
   {
    "source": "FRED MELIPRCOUNTY48497",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
   },
   {
    "source": "FRED MORTGAGE30US",
-   "latest_observation": "2026-11-19",
-   "age_days": 5,
+   "latest_observation": "2026-11-25",
+   "age_days": 4,
    "warn_days": 14,
    "max_days": 35,
    "level": "OK"
   },
   {
    "source": "FRED MSACSR",
-   "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "latest_observation": "2026-10-01",
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1040,7 +1050,7 @@
   {
    "source": "FRED PAYEMS",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1048,7 +1058,7 @@
   {
    "source": "FRED PERMIT",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1056,7 +1066,7 @@
   {
    "source": "FRED UMCSENT",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1064,7 +1074,7 @@
   {
    "source": "FRED UNRATE",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1072,7 +1082,7 @@
   {
    "source": "FRED WICH620LF",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1080,7 +1090,7 @@
   {
    "source": "FRED WICH620NAN",
    "latest_observation": "2026-10-01",
-   "age_days": 54,
+   "age_days": 59,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1088,7 +1098,7 @@
   {
    "source": "FRED WICH620URN",
    "latest_observation": "2026-09-01",
-   "age_days": 84,
+   "age_days": 89,
    "warn_days": 120,
    "max_days": 240,
    "level": "OK"
@@ -1097,19 +1107,19 @@
  "rate_features_as_of": {
   "mortgage_30yr": {
    "series_id": "MORTGAGE30US",
-   "date": "2026-11-19",
-   "value": 7.28,
+   "date": "2026-11-25",
+   "value": 7.21,
    "basis": "latest observation",
    "value_1q_earlier": 6.65,
-   "value_4q_earlier": 6.24
+   "value_4q_earlier": 6.26
   },
   "ten_year": {
    "series_id": "DGS10",
-   "date": "2026-11-20",
-   "value": 5.05,
+   "date": "2026-11-25",
+   "value": 4.928,
    "basis": "7-day average of daily observations",
-   "value_1q_earlier": 4.702,
-   "value_4q_earlier": 4.124
+   "value_1q_earlier": 4.685999999999999,
+   "value_4q_earlier": 4.068
   },
   "fed_funds": {
    "series_id": "FEDFUNDS",
@@ -1122,27 +1132,27 @@
  },
  "rates_outlook": {
   "as_of_month": "2026-11",
-  "mortgage_30yr_month_avg": 7.19,
+  "mortgage_30yr_month_avg": 7.2,
   "mortgage_30yr_latest_weekly": {
-   "date": "2026-11-19",
-   "rate": 7.28
+   "date": "2026-11-25",
+   "rate": 7.21
   },
-  "treasury_10y": 4.99,
-  "spread_3m": 2.09,
+  "treasury_10y": 4.97,
+  "spread_3m": 2.1,
   "spread_long_run_median": 1.68,
-  "forward_10y_in_36m": 5.22,
+  "forward_10y_in_36m": 5.2,
   "horizons": [
    {
     "months": 6,
     "month": "2027-05",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.12,
-    "curve_forward_long_spread": 6.71,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.11,
+    "curve_forward_long_spread": 6.69,
     "status": "TOO_WIDE",
     "band_coverage_10_90": 0.901,
-    "p10": 6.34,
+    "p10": 6.35,
     "p25": 6.73,
     "p50": 7.13,
     "p75": 7.61,
@@ -1152,63 +1162,63 @@
     "months": 12,
     "month": "2027-11",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.17,
-    "curve_forward_long_spread": 6.76,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.16,
+    "curve_forward_long_spread": 6.74,
     "status": "TOO_WIDE",
     "band_coverage_10_90": 0.931,
-    "p10": 6.02,
-    "p25": 6.52,
-    "p50": 7.05,
-    "p75": 7.8,
-    "p90": 8.5
+    "p10": 6.03,
+    "p25": 6.53,
+    "p50": 7.06,
+    "p75": 7.81,
+    "p90": 8.51
    },
    {
     "months": 18,
     "month": "2028-05",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.21,
-    "curve_forward_long_spread": 6.79,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.2,
+    "curve_forward_long_spread": 6.78,
     "status": "TOO_WIDE",
     "band_coverage_10_90": 0.93,
     "p10": 5.76,
-    "p25": 6.32,
+    "p25": 6.33,
     "p50": 6.99,
     "p75": 7.8,
-    "p90": 8.99
+    "p90": 9.0
    },
    {
     "months": 24,
     "month": "2028-11",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
+    "center": 7.2,
+    "no_change": 7.2,
     "curve_forward": 7.23,
-    "curve_forward_long_spread": 6.82,
+    "curve_forward_long_spread": 6.81,
     "status": "TESTED",
     "band_coverage_10_90": 0.881,
     "p10": 5.47,
     "p25": 6.09,
-    "p50": 6.98,
-    "p75": 7.8,
-    "p90": 9.34
+    "p50": 6.99,
+    "p75": 7.81,
+    "p90": 9.35
    },
    {
     "months": 30,
     "month": "2029-05",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.27,
-    "curve_forward_long_spread": 6.86,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.26,
+    "curve_forward_long_spread": 6.84,
     "status": "TESTED",
     "band_coverage_10_90": 0.888,
-    "p10": 5.02,
+    "p10": 5.03,
     "p25": 5.96,
-    "p50": 6.94,
+    "p50": 6.95,
     "p75": 7.8,
     "p90": 9.61
    },
@@ -1216,31 +1226,31 @@
     "months": 36,
     "month": "2029-11",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.31,
-    "curve_forward_long_spread": 6.9,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.3,
+    "curve_forward_long_spread": 6.88,
     "status": "TESTED",
     "band_coverage_10_90": 0.887,
-    "p10": 4.83,
-    "p25": 5.81,
-    "p50": 6.93,
-    "p75": 7.81,
+    "p10": 4.84,
+    "p25": 5.82,
+    "p50": 6.94,
+    "p75": 7.82,
     "p90": 9.97
    },
    {
     "months": 42,
     "month": "2030-05",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.35,
-    "curve_forward_long_spread": 6.94,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.34,
+    "curve_forward_long_spread": 6.92,
     "status": "TESTED",
     "band_coverage_10_90": 0.887,
     "p10": 4.61,
     "p25": 5.74,
-    "p50": 6.89,
+    "p50": 6.9,
     "p75": 7.86,
     "p90": 10.23
    },
@@ -1248,53 +1258,53 @@
     "months": 48,
     "month": "2030-11",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.39,
-    "curve_forward_long_spread": 6.98,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.38,
+    "curve_forward_long_spread": 6.97,
     "status": "TESTED",
     "band_coverage_10_90": 0.886,
     "p10": 4.58,
-    "p25": 5.6,
-    "p50": 6.84,
-    "p75": 7.82,
+    "p25": 5.61,
+    "p50": 6.85,
+    "p75": 7.83,
     "p90": 10.45
    },
    {
     "months": 54,
     "month": "2031-05",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.44,
-    "curve_forward_long_spread": 7.02,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.43,
+    "curve_forward_long_spread": 7.01,
     "status": "TESTED",
     "band_coverage_10_90": 0.88,
-    "p10": 4.36,
-    "p25": 5.54,
+    "p10": 4.37,
+    "p25": 5.55,
     "p50": 6.65,
-    "p75": 8.08,
+    "p75": 8.09,
     "p90": 10.44
    },
    {
     "months": 60,
     "month": "2031-11",
     "rule": "NO_CHANGE",
-    "center": 7.19,
-    "no_change": 7.19,
-    "curve_forward": 7.48,
-    "curve_forward_long_spread": 7.06,
+    "center": 7.2,
+    "no_change": 7.2,
+    "curve_forward": 7.47,
+    "curve_forward_long_spread": 7.05,
     "status": "TOO_WIDE",
     "band_coverage_10_90": 0.916,
     "p10": 4.32,
-    "p25": 5.49,
-    "p50": 6.51,
+    "p25": 5.5,
+    "p50": 6.52,
     "p75": 8.23,
     "p90": 10.58
    }
   ],
   "method": "docs/RATES_PLAN.md",
-  "generated_at_utc": "2026-11-24T00:59:17+00:00",
+  "generated_at_utc": "2026-11-29T21:24:49+00:00",
   "test": {
    "6": {
     "origins_tested": 497,
@@ -1414,7 +1424,7 @@
      "2020-2029": {
       "NO_CHANGE": 0.914,
       "CURVE_FORWARD": 0.887,
-      "CURVE_FORWARD_LONG_SPREAD": 1.217
+      "CURVE_FORWARD_LONG_SPREAD": 1.218
      }
     }
    },
@@ -1593,7 +1603,7 @@
       "CURVE_FORWARD_LONG_SPREAD": 0.954
      },
      "2020-2029": {
-      "NO_CHANGE": 2.1,
+      "NO_CHANGE": 2.101,
       "CURVE_FORWARD": 1.929,
       "CURVE_FORWARD_LONG_SPREAD": 2.306
      }
@@ -1681,7 +1691,7 @@
       "n": 461,
       "mae": 1.39,
       "median_abs_error": 1.3,
-      "mean_error": -0.684
+      "mean_error": -0.683
      }
     },
     "published_mae": 1.251,
@@ -1775,7 +1785,7 @@
       "CURVE_FORWARD_LONG_SPREAD": 1.219
      },
      "2020-2029": {
-      "NO_CHANGE": 2.903,
+      "NO_CHANGE": 2.904,
       "CURVE_FORWARD": 2.521,
       "CURVE_FORWARD_LONG_SPREAD": 2.875
      }
@@ -1837,7 +1847,7 @@
      },
      "2020-2029": {
       "NO_CHANGE": 3.324,
-      "CURVE_FORWARD": 2.822,
+      "CURVE_FORWARD": 2.823,
       "CURVE_FORWARD_LONG_SPREAD": 3.069
      }
     }
